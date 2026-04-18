@@ -1,4 +1,4 @@
-For some reason the thing is most of the time copying the roblox animation id's instead of the id's of the animations the player is doing here is the script I am talking about it's driven me crazy I've been trying to fix it for months '--// Services
+--// Services
 local Players = game:GetService("Players")
 local UserInputService = game:GetService("UserInputService")
 local RunService = game:GetService("RunService")
@@ -359,4 +359,4 @@ Mouse.Button1Down:Connect(function()
 			end
 		end
 	end
-end)'
+end)
